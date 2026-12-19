@@ -1,0 +1,64 @@
+.wall img:first-child{object-position:center 42%}
+#products .sectionhead h2{max-width:100%}
+#plant h2{margin-bottom:26px}
+#plant{padding-block:clamp(48px,5vw,90px)}
+#plant .work-filters{flex-wrap:wrap}
+#plant .machines a{scroll-margin:100px}
+#example{padding-bottom:0}
+.process8{background:#111821;border-radius:18px;display:grid;grid-template-columns:38% 62%;color:white;overflow:hidden;align-items:center;margin:24px 0 12px}
+.steps8{padding:clamp(22px,3vw,54px)}
+.steps8 h2{font-size:clamp(30px,3.2vw,58px);margin-bottom:24px}
+#timeline button{display:flex;width:100%;align-items:center;gap:16px;text-align:left;color:#c5cfda;font-size:clamp(15px,1.22vw,22px);padding:12px 0;border-top:1px solid #ffffff25;min-height:44px}
+#timeline span{color:#96a6b8;font-size:.82em;letter-spacing:.08em}
+#timeline button[aria-current=true],#timeline button:hover{color:white}
+#timeline [aria-current=true] span,#timeline button:hover span{color:#ff7745}
+#timeline [aria-current=true]{border-top-color:#ff632d}
+.film8 video{display:block;width:100%;aspect-ratio:936/580;background:#101820;object-fit:cover}
+.story h3{margin-top:1.55em;font-size:clamp(20px,1.7vw,32px)}
+#about .story h3+p{margin-top:12px}
+#contact .contacts{gap:32px 5%;align-items:center}
+#contact .legal{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.6fr;gap:22px;align-items:start}
+#contact .legal .actions{align-self:start}
+#contact #requisites summary{padding:10px 0}
+#contact #requisites[open]{grid-column:1/-1}
+#contact #requisites[open]+.actions{grid-column:1/-1}
+.map8{border-radius:16px;overflow:hidden;background:#182331}
+.map8 iframe{display:block;width:100%;height:clamp(265px,24vw,400px);border:0}
+.map8 div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 18px;font-size:15px}
+.map8 a{padding:10px 0}
+.map8 a:last-child{color:#ff9e74}
+#quote #delivery-note{font-size:15px;line-height:1.45;margin:10px 0 16px}
+#quote .fields .wide{grid-column:1/-1}
+#quote .fields input{min-width:0;width:100%}
+#quote .fields label{min-width:0;font-size:15px}
+#quote #request .fine{margin:12px 0}
+#quote #comment{min-height:70px}
+#quote #delivery-note:has(+form[hidden]){display:none}
+#quote #attachments:empty{margin:0}
+#quote .drop{border-color:#9caabb;padding:18px}
+@media(max-width:940px){
+ #contact .legal{grid-template-columns:1fr;gap:12px}
+ .process8{grid-template-columns:1fr}
+ .steps8{padding:22px}
+ #timeline{display:flex;flex-wrap:wrap;gap:6px}
+ #timeline button{border:1px solid #435260;border-radius:8px;gap:6px;min-height:38px;width:auto;padding:7px 10px;font-size:14px}
+ #timeline [aria-current=true]{border-color:#ff7640}
+ .steps8 h2{margin-bottom:16px}
+}
+@media(max-width:760px){
+ #products .sectionhead h2{max-width:none}
+ .map8 div{font-size:13px;padding:6px 12px}
+ .map8 iframe{height:232px}
+ #quote .fields label{font-size:13px}
+ #quote .fields input,#quote textarea{font-size:16px}
+ .copy5 .actions .btn{font-size:clamp(12px,3.45vw,16px);padding-inline:10px}
+ .copy5 .actions{gap:8px}
+ .steps8{padding:20px 15px 14px}
+ #timeline button{font-size:13px;padding:6px 9px}
+ #timeline button span{display:none}
+}
+@media(min-width:761px){
+ .wall:after{background:linear-gradient(90deg,#050c15ed,#050c1599 40%,transparent 80%),linear-gradient(#030a11bf,transparent 30%,transparent 65%,#030a11ed)}
+}
+#review:focus{outline:none}
+#contact .contacts p small{display:inline-block;margin-top:8px;font-size:14px}
