@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f5f7"><meta name="robots" content="noindex,nofollow">
+<title>МРМ · Как изготавливают вал</title>
+<link rel=stylesheet href="style.css">
+<link rel="preload" href="type/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 39'%3E%3Cpath fill='%23ff5219' d='M10 3H20L10 36H0ZM23 3H33L23 36H13ZM36 3H46L36 36H26Z'/%3E%3C/svg%3E">
+<style>header,.hero,#services,#quality,.prep,#faq,.final,footer{display:none!important}.back{height:var(--head);display:flex;align-items:center;justify-content:space-between;padding-inline:5%;background:#101419;color:white;border-bottom:1px solid #ffffff22;position:sticky;top:0;z-index:5}.back a{font-size:15px}.back .btn{background:#ce3906;min-height:44px;font-size:14px}body{background:#101419}</style></head><body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="logo" viewBox="0 0 155 36"><path fill="#fa4b12" d="M0 33 11 3h10L10 33zm14 0L25 3h10L24 33zm14 0L39 3h10L38 33z"/><path fill="currentColor" d="M55 3h10l7 15 7-15h10v30h-9V16l-6 13h-5l-6-13v17h-8zM93 3h16c14 0 14 22 0 22h-7v8h-9zm9 7v8h5c6 0 6-8 0-8zM121 3h10l7 15 7-15h10v30h-9V16l-6 13h-5l-6-13v17h-8z" fill-rule="evenodd"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M13 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l6 6v3m-7-9v7h7m-2 5v7m-3.5-3.5h7"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><path d="m20 11-9.2 9a5.8 5.8 0 0 1-8-8L13 2.8a3.9 3.9 0 0 1 5.5 5.5l-9.3 9.1a2 2 0 0 1-2.8-2.8L15 6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L21 11Q22.5 12 21 13L8 21Q6 22 6 20Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M2.8 7 12 2l9.2 5v10L12 22l-9.2-5zM3 7l9 5 9-5M12 12v10m-5-17.5 9.3 5.2"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+</defs></svg>
+<header><div class="wrap top">
+<a class="brand" href="#home" aria-label="МРМ — главная"><svg><use href="#logo"/></svg></a>
+<nav id="menu"><a href="#services">Производство</a><a href="#process">Как изготавливаем</a><a href="#quality">Контроль качества</a><a href="#faq">Вопросы</a></nav>
+<button class="btn dark" data-quote>Запросить расчёт</button>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+</div></header>
+<div class="back"><a href="index.html#products">← МРМ</a><a href="index.html#request-quote" class="btn hot">Заявка на вал</a></div><main id="home">
+<section class="hero">
+<div class="wrap scene">
+<div class="intro">
+<div class="eyebrow">Машиностроительное предприятие</div>
+<h1>Детали и узлы<br>по чертежам<span>.</span></h1>
+<p>Механическая обработка металла и&nbsp;изготовление металлоконструкций. От&nbsp;единичных деталей до&nbsp;серийных партий.</p>
+<div class="actions"><button class="btn hot" data-quote><svg class="icon"><use href="#clip"/></svg>Загрузить чертёж</button><button class="btn outline" id="watch"><svg class="icon"><use href="#play"/></svg>Смотреть в 3D</button></div>
+</div>
+<div class="product">
+<img id="photo" src="media/shaft.webp" fetchpriority="high" alt="Ступенчатый приводной вал со шпоночным пазом">
+<svg class="leader" viewBox="0 0 100 100" aria-hidden="true"><path/><circle fill="#ff511b" r=".65"/></svg>
+<button id="hotspot" aria-controls="feature" aria-expanded="false"><svg class="icon"><use href="#plus"/></svg><span></span></button>
+<aside id="feature" hidden></aside>
+</div>
+<div class="carousel">
+<button class="circle prev" id="prev" aria-label="Предыдущая деталь"><svg class="icon"><use href="#next"/></svg></button>
+<button class="circle" id="nextPart" aria-label="Следующая деталь"><svg class="icon"><use href="#next"/></svg></button>
+<div class="digits"><span id="counter">01</span><i></i>03</div>
+</div>
+<div class="caption" aria-live="polite"><div id="prodName">Вал приводной ВП-120</div><small id="prodInfo">Сталь 45 · Точение и фрезерование</small></div>
+</div>
+</section>
+<section class="section wrap" id="services">
+<div class="eyebrow">Производство</div>
+<div class="sectionhead"><h2>Что мы изготавливаем</h2><p>Выберите направление, чтобы посмотреть примеры изделий и требования к чертежу.</p></div>
+<div id="cards"></div>
+</section>
+<section id="process" aria-label="Процесс изготовления вала">
+<div class="sticky"><div class="wrap studio">
+<div class="studiohead"><div class="eyebrow">Вал приводной ВП-120</div><button id="enlarge" class="ghost"><svg class="icon"><use href="#cube"/></svg>Рассмотреть в 3D</button></div>
+<div class="stageText" aria-live="polite"><h2 id="stepName">Чертёж вала</h2><p id="stepDesc"></p>
+<div class="parameter"><span id="stepMetric"></span><small id="stepHint"></small></div></div>
+<div class="model"><div id="canvas" role="img" aria-label="Трёхмерная модель вала с пролётом камеры и токарной обработкой"></div>
+<div class="fallback" hidden><img src="media/shaft.webp" alt="Вал ВП-120"><a href="shaft.mp4">Воспроизвести видео</a></div>
+<div class="note">Иллюстрация · Геометрия условная</div></div>
+<div class="controls"><button id="autoplay" class="circle" aria-label="Воспроизвести"><svg class="icon"><use href="#play"/></svg></button><div class="timeline"><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Ход обработки вала"><div id="stages"></div></div></div>
+</div></div>
+</section>
+<section id="quality" class="wrap section">
+<img src="media/measure.webp" loading="lazy" alt="Измерительный щуп на обработанной поверхности">
+<div><div class="eyebrow">Контроль качества</div>
+<h2>Что проверяем<br>у готовой детали</h2>
+<p>Для вала важны не только диаметры. От соосности шеек зависит, как он будет вращаться в опорах.</p>
+<div class="accordion" id="checks"></div></div>
+</section>
+<section class="prep section"><div class="wrap">
+<div class="eyebrow">Инженеру и снабженцу</div>
+<div class="sectionhead"><h2>Что нужно для расчёта</h2><button class="btn dark" data-quote><svg class="icon"><use href="#file"/></svg>Составить заявку</button></div>
+<div class="guide">
+<article><svg viewBox="0 0 84 67"><path d="M8 59V9h47l14 14v36H8ZM55 9v14h14M14 34h35m-18-17v34M50 42h13m-13 6h13"/><circle cx="31" cy="34" r="13"/><circle cx="31" cy="34" r="7"/><path class="accent" d="M11 5h40M5 10v47M59 6l14 14"/></svg><h3>Чертёж и модель</h3><p>Приложите актуальную ревизию чертежа с размерами, посадками и шероховатостью. Если есть 3D-модель, добавьте STEP.</p></article>
+<article><svg viewBox="0 0 84 67"><path d="M8 26 39 9l34 13-31 18zM8 26v14l34 17 31-18V22M42 40v17M8 33l34 17 31-18"/><path class="accent" d="M19 27 46 12m-18 20 28-17M38 36l27-17"/></svg><h3>Материал и партия</h3><p>Укажите марку металла, количество деталей и возможность замены материала. Для серии укажите размер первой партии.</p></article>
+<article><svg viewBox="0 0 84 67"><circle cx="40" cy="35" r="24"/><circle cx="40" cy="35" r="19"/><path d="M34 5h12m-6 0v6M20 20l-5-6m-2 2 5-5"/><path class="accent" d="M40 20v15l12 6M66 20h8m-6 7h12"/></svg><h3>Срок и приёмка</h3><p>Уточните дату, город поставки и состав документов. Выделите размеры, для которых нужен отдельный протокол измерений.</p></article>
+</div>
+<details id="after"><summary>Что происходит после согласования заказа?<svg class="icon"><use href="#plus"/></svg></summary>
+<div class="guide">
+<article><h3>Подготовка</h3><p>Фиксируем ревизию чертежа и способ приёмки. Технолог определяет последовательность операций и места промежуточного контроля.</p></article>
+<article><h3>Первая деталь</h3><p>Для пробной партии согласуем, какие параметры подтвердить перед серией. Если чертёж изменился, проверяем, к какой партии относится изменение.</p></article>
+<article><h3>Приёмка и отгрузка</h3><p>Сверяем изделия со спецификацией, готовим согласованные документы. Защищаем посадочные поверхности при упаковке.</p></article>
+</div></details></div></section>
+<section class="wrap section" id="faq"><div><div class="eyebrow">Перед заказом</div><h2>Частые вопросы</h2></div><div class="accordion" id="questions"></div></section>
+<section class="final"><div class="wrap"><h2>Покажите нам<br>ваш чертёж<span>.</span></h2><button class="btn hot" data-quote><svg class="icon"><use href="#clip"/></svg>Загрузить чертёж</button></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#home" aria-label="МРМ"><svg><use href="#logo"/></svg></a><span>Машиностроение и металлообработка</span><a href="#home">Наверх</a></div></footer>
+<dialog id="details"><button class="circle close" aria-label="Закрыть"><svg class="icon"><use href="#plus"/></svg></button><div id="detailBody"></div></dialog>
+<script src="v5/part.js" defer></script></body></html>

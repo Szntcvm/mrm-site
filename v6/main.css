@@ -1,0 +1,28 @@
+.wall:after{background:linear-gradient(90deg,#030a11cf,transparent 71%),linear-gradient(#030a11bd,transparent 25%,transparent 65%,#030a11ed)}
+.wall img{object-position:55% center}
+.copy5 p{max-width:26em}
+#counter{font:500 15px monospace;letter-spacing:.08em;margin-right:22px}
+.strip .buttons{margin-left:auto}
+#review pre{font:inherit;font-size:16px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;background:#eef2f5;padding:18px;border-radius:10px}
+#review .btn{width:100%;margin-bottom:10px;font-size:16px}
+#editDraft{display:block;margin:10px auto;text-decoration:underline}
+#quote [hidden]{display:none}
+@media(min-width:761px) and (max-width:1050px){
+  #counter{display:none}
+  .wall img{object-position:48% center}
+  .wall:after{background:linear-gradient(90deg,#050c15df,transparent),linear-gradient(#030a11bf,transparent 35%,#030a11c9)}
+}
+@media(max-width:760px){
+  .cover{height:auto;min-height:0}
+  .wall{height:clamp(310px,82vw,410px)}
+  .wall img{object-position:right center}
+  .wall:after{background:linear-gradient(#060d16db,transparent 37%,transparent 53%,var(--night))}
+  .deck{padding:clamp(240px,64vw,320px) 0 112px}
+  .copy5 h1{font-size:clamp(28px,9vw,54px);margin:.4em 0}
+  .copy5 .actions{margin-top:22px;gap:8px}
+  .copy5 .btn{padding:0 10px;font-size:clamp(12px,3.4vw,16px)}
+  #counter{display:none}
+  .tabs{width:calc(100% - 112px)}
+  .strip{bottom:30px}
+}
+@media(max-width:360px){.copy5 .btn{padding:0 7px}}
